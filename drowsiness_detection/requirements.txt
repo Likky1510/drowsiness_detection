@@ -1,0 +1,15 @@
+# Core computer vision and math libraries
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+# Facial landmarks and detection
+mediapipe==0.10.14
+
+# Audio alert system (stable alternative to playsound)
+pygame==2.6.1
+
+# Fix for TensorFlow / Mediapipe protobuf import issue
+protobuf==3.20.3
+
+# Utility helpers (optional but useful)
+imutils==0.5.4
